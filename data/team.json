@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alex",
+    "name": "Maël",
+    "role": "Pacer",
+    "bio": "Music man, Engineer",
+    "image": "/team/mael.png",
+    "instagram": "https://instagram.com/"
+  },
+  {
+    "id": "maya",
+    "name": "Coach Kay",
+    "role": "Captain",
+    "bio": "Founder, Coach, Inspiration",
+    "image": "/team/kay.png",
+    "instagram": "https://instagram.com/"
+  },
+  {
+    "id": "jordan",
+    "name": "Sacha",
+    "role": "Pacer",
+    "bio": "Interval Master, Super-mom",
+    "image": "/team/sacha.png",
+    "instagram": "https://instagram.com/"
+  }
+]
