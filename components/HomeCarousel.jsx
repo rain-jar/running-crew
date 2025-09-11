@@ -6,9 +6,9 @@ import 'swiper/css'
 import 'swiper/css/pagination'
 
 const slides = [
-  { src: '/hero-1.png', alt: 'Group run at sunrise' },
-  { src: '/hero-2.png', alt: 'City loop by the river' },
-  { src: '/hero-3.png', alt: 'Track workout night' },
+  { src: '/hero-2.png', alt: 'Group run at sunrise' },
+  { src: '/hero-3.png', alt: 'City loop by the river' },
+  { src: '/hero-1.png', alt: 'Track workout night' },
 ]
 
 export default function HomeCarousel() {
