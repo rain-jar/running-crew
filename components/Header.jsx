@@ -83,8 +83,8 @@ export default function Header() {
                     </button>
                     </div>
                     <nav className="flex flex-col gap-1 p-2">
-                    <a href="/about" onClick={() => { setSlide(false); setTimeout(() => setOpen(false), 200) }} className="rounded-lg px-3 py-3 hover:bg-white/5">About</a>
                     <a href="/team" onClick={() => { setSlide(false); setTimeout(() => setOpen(false), 200) }} className="rounded-lg px-3 py-3 hover:bg-white/5">Team</a>
+                    <a href="/about" onClick={() => { setSlide(false); setTimeout(() => setOpen(false), 200) }} className="rounded-lg px-3 py-3 hover:bg-white/5">About</a>
                     <a href="/announcements" onClick={() => { setSlide(false); setTimeout(() => setOpen(false), 200) }} className="rounded-lg px-3 py-3 hover:bg-white/5">Announcements</a>
                     </nav>
                 </aside>
