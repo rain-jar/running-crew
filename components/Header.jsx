@@ -42,7 +42,10 @@ export default function Header() {
             </div>
 
             {/* Center: Absolutely centered logo + title (never shifts) */}
-            <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-center gap-2 pointer-events-none">
+            <Link
+                href="/"
+                className="absolute inset-x-0 top-1/2 -translate-y-1/2 flex items-center justify-center gap-2 pointer-events-none"
+            >
                 <img
                 src="/logo.png"
                 alt="Running Crew Logo"
@@ -51,7 +54,7 @@ export default function Header() {
                 <span className="text-sm sm:text-base md:text-lg font-semibold tracking-wide pointer-events-auto">
                 45.48°N
                 </span>
-            </div>
+            </Link>
         </div>
 
         {/* Mobile drawer (fixed; does not affect header grid) */}
